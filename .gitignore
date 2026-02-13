@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Models (large files)
+models/embedder_arcface.onnx
+
+# Data (enrolled faces - keep structure but not actual data)
+data/enroll/*/
+data/db/*.npz
+data/db/*.json
+data/face_histories/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# ESP8266 firmware
+*.bin
